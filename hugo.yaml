@@ -1,4 +1,5 @@
-# User site: repo name must be SeanXie568.github.io and baseURL must match.
+# Published from: https://github.com/SeanXie568/SeanXie568.github.io
+# User site: live at https://SeanXie568.github.io/
 baseURL: "https://SeanXie568.github.io/"
 languageCode: en-us
 title: "SeanXie568"
