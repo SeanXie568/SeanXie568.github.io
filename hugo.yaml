@@ -1,0 +1,79 @@
+# Replace YOUR_GITHUB_USERNAME with your GitHub username. For a user/org site the
+# repository name must be YOUR_GITHUB_USERNAME.github.io and baseURL must match.
+baseURL: "https://YOUR_GITHUB_USERNAME.github.io/"
+languageCode: en-us
+title: "My Site"
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+enableEmoji: true
+
+pagination:
+  pagerSize: 5
+
+minify:
+  disableXML: true
+
+languages:
+  en:
+    languageName: English
+    weight: 1
+    taxonomies:
+      category: categories
+      tag: tags
+    menu:
+      main:
+        - name: Home
+          url: /
+          weight: 1
+        - name: Posts
+          url: posts/
+          weight: 2
+        - name: Archive
+          url: archives/
+          weight: 3
+        - name: Tags
+          url: tags/
+          weight: 4
+        - name: Search
+          url: search/
+          weight: 5
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production
+  description: "Personal site built with Hugo and PaperMod."
+  author: "Your Name"
+
+  defaultTheme: auto
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+
+  homeInfoParams:
+    Title: "Hi, I'm Your Name"
+    Content: >
+      This is my personal homepage. Edit `hugo.yaml` and the files under `content/`
+      to replace this text, then push to GitHub to publish with GitHub Pages.
+
+  socialIcons:
+    - name: github
+      title: GitHub
+      url: "https://github.com/YOUR_GITHUB_USERNAME"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
