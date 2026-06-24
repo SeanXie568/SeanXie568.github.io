@@ -1,6 +1,6 @@
 ---
 date: '2026-05-11T22:22:04-07:00'
-draft: true
+draft: false
 title: 'A_nla'
 ---
 # Can LLMs Explain LLMs?
@@ -90,6 +90,7 @@ This is not unique to NLA — it is a broader danger in language-based interpret
 Despite these concerns, I still think this direction is genuinely valuable.
 
 NLA could become a powerful tool for:
+
 - auditing
 - anomaly detection
 - hypothesis generation
